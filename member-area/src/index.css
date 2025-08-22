@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+@import "tailwindcss";
+
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background-color: #ffffff;
+  font-family: 'Inter', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Ensure placeholder text color consistency in production */
+input::placeholder, textarea::placeholder {
+  color: #9ca3af; /* text-gray-400 */
+}
+
+input::-webkit-input-placeholder, textarea::-webkit-input-placeholder {
+  color: #9ca3af; /* text-gray-400 */
+}
+
+input::-moz-placeholder, textarea::-moz-placeholder {
+  color: #9ca3af; /* text-gray-400 */
+  opacity: 1;
+}
+
+input:-ms-input-placeholder, textarea:-ms-input-placeholder {
+  color: #9ca3af; /* text-gray-400 */
+}

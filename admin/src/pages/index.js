@@ -1,0 +1,11 @@
+export { default as Dashboard } from './Dashboard';
+export { default as Login } from './Login';
+export { default as Pesanan } from './Pesanan';
+export { default as Layanan } from './Layanan';
+export { default as Pengguna } from './Pengguna';
+export { default as Laporan } from './Laporan';
+export { default as Pengaturan } from './Pengaturan';
+export { default as TambahPesanan } from './TambahPesanan';
+export { default as DetailPesanan } from './DetailPesanan';
+export { default as Print } from './Print';
+export { default as ResetPassword } from './ResetPassword';
